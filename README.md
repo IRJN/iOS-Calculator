@@ -1,2 +1,2 @@
 # iOS-Calculator
-Developed a classifier using TF-IDF and n-gram features to distinguish code written by LLM vs human-written code.
+Built a SwiftUI-based calculator that computes mathematical functions with Taylor series.
